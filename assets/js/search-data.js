@@ -30,7 +30,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "post-from-snp-reach-to-the-stanford-neurodiversity-summit",
+        },{id: "post-presenting-my-spaceflight-immunity-research-at-sccur-and-asgsr",
+        
+          title: "Presenting my spaceflight immunity research at SCCUR and ASGSR",
+        
+        description: "what I learned from presenting my research on the spleen in space at two conferences",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/presenting-at-sccur-and-asgsr/";
+          
+        },
+      },{id: "post-from-snp-reach-to-the-stanford-neurodiversity-summit",
         
           title: "From SNP-REACH to the Stanford Neurodiversity Summit",
         
